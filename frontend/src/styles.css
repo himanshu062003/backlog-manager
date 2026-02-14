@@ -1,0 +1,49 @@
+:root{
+    --bg: #f7fbff;
+    --card: #ffffff;
+    --muted: #7a7a7a;
+    --accent: #2563eb;
+    --success: #16a34a;
+  }
+  
+  body{
+    font-family: Inter, Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg,#eef6ff 0%, #ffffff 100%);
+    margin:0;
+    padding:20px;
+    color:#111827;
+  }
+  
+  .container{ max-width:1100px; margin:0 auto; }
+  
+  .top{
+    display:flex; justify-content:space-between; align-items:center;
+    margin-bottom:18px;
+  }
+  .top h1{ margin:0; font-size:1.6rem; }
+  .backlog{ background:var(--card); padding:8px 14px; border-radius:10px; box-shadow:0 6px 18px rgba(37,99,235,0.06); }
+  
+  .keys{ display:flex; gap:12px; margin:12px 0 18px; }
+  .keys input{ padding:8px 10px; border-radius:8px; border:1px solid #e6eef8; width:220px; }
+  
+  .upload h2{ margin:8px 0; }
+  
+  .card{ background:var(--card); padding:14px; border-radius:12px; box-shadow:0 6px 18px rgba(2,6,23,0.06); margin-bottom:12px; }
+  
+  textarea{ width:100%; min-height:80px; padding:10px; border-radius:8px; border:1px solid #e6eef8; resize:vertical; }
+  
+  .row{ display:flex; gap:8px; margin-top:8px; align-items:center; }
+  .btn{ background:var(--accent); color:white; padding:8px 12px; border-radius:8px; border:0; cursor:pointer; }
+  .btn.small{ padding:6px 10px; font-size:0.9rem; background:#0b63d9; }
+  .task-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:12px; margin-top:12px; }
+  
+  .task .meta{ display:flex; justify-content:space-between; align-items:center; color:var(--muted); margin-bottom:8px; font-size:0.9rem; }
+  .status{ padding:6px 10px; border-radius:20px; color:white; font-weight:600; text-transform:capitalize; font-size:0.8rem; }
+  .status.pending{ background:#f59e0b; }
+  .status.done{ background:var(--success); }
+  .thumb{ width:100%; max-height:240px; object-fit:cover; border-radius:10px; margin-top:8px; }
+  .answer{ background:#fafafa; padding:8px; border-radius:8px; margin:8px 0; }
+  .a-meta{ color:var(--muted); font-size:0.85rem; margin-bottom:6px; }
+  .badge{ background:var(--success); color:white; padding:3px 8px; border-radius:10px; font-size:0.75rem; margin-left:8px; }
+  .muted{ color:#9aa3b2; font-size:0.85rem; margin-left:8px; }
+  
